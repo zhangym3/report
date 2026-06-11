@@ -1,0 +1,9 @@
+node_modules
+dist
+dist.zip
+dist-*.zip
+.idea
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.DS_Store
